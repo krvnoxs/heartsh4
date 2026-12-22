@@ -16,22 +16,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=800&lines=%24+Initializing+security+environment...;%24+Analyzing+attack+surfaces...;%24+Hardening+cloud+infrastructure...;%24+Automating+defense+mechanisms...;%24+STATUS%3A+SECURITY+BY+DESIGN" />
 
-<br/><br/>
-
-<a href="https://github.com/krvnoxs">
-<img src="https://img.shields.io/badge/GITHUB-0A0F18?style=for-the-badge&logo=github&logoColor=00F5D4"/>
-</a>
-<a href="https://linkedin.com/in/krvnoxs">
-<img src="https://img.shields.io/badge/LINKEDIN-0A0F18?style=for-the-badge&logo=linkedin&logoColor=0EA5E9"/>
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/01%20%2F%20OFFENSIVE_SECURITY-00F5D4?style=flat-square&labelColor=0A0F18"/>
-<img src="https://img.shields.io/badge/02%20%2F%20DEFENSIVE_SECURITY-0EA5E9?style=flat-square&labelColor=0A0F18"/>
-<img src="https://img.shields.io/badge/03%20%2F%20DEVSECOPS-7C3AED?style=flat-square&labelColor=0A0F18"/>
-
-<br/><br/>
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00F5D4,50:0EA5E9,100:7C3AED&section=header"/>
 

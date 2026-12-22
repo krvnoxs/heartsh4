@@ -1,4 +1,3 @@
-# KRVNOXS
 
 <div align="center">
 
@@ -6,7 +5,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=48&duration=2200&pause=1800&color=E2E8F0&center=true&vCenter=true&width=850&height=85&lines=KRVNOXS" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=48&duration=22&pause=1000&color=E2E8F0&center=true&vCenter=true&width=850&height=85&lines=KRVNOXS" />
 
 ### CYBERSECURITY SPECIALIST
 
